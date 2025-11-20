@@ -39,11 +39,22 @@ unset($pdo);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo $user ? htmlspecialchars($user['fullname']) . "'s Gallery" : "User Not Found"; ?></title>
+    <title><?php echo $user ? htmlspecialchars($user['fullname']) . ' - Photographer | PhotoBridge' : 'User Not Found'; ?></title>
+    <?php if ($user): ?>
+    <meta name="description" content="<?php echo htmlspecialchars(substr(strip_tags($user['about_me']), 0, 160)); ?>...">
+    <link rel="icon" type="image/svg" href="public/images/svg.svg">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="<?php echo $baseURL . '/profile.php?id=' . $userId; ?>">
+    <meta property="og:title" content="<?php echo htmlspecialchars($user['fullname']) . ' - Photographer | PhotoBridge'; ?>">
+    <meta property="og:description" content="<?php echo htmlspecialchars(substr(strip_tags($user['about_me']), 0, 160)); ?>...">
+    <meta property="og:image" content="<?php echo $baseURL . '/' . htmlspecialchars($user['profile_picture'] ?? 'public/images/va.PNG'); ?>">
+    <?php endif; ?>
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="landingpage.css">
     <link rel="stylesheet" href="dashboard.css">
-     <link rel="icon" type="image/svg" href="public/images/svg.svg">
     <style>
         /* 
          * On this public profile page, we want to ensure a consistent

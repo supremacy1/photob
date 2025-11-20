@@ -56,11 +56,20 @@ unset($pdo);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Photographers Dashboard</title>
+    <title>Certified Photographers | PhotoBridge</title>
+    <meta name="description" content="Browse our directory of certified and professional photographers. Find the perfect talent for your next project or event.">
+    <link rel="icon" type="image/svg" href="public/images/svg.svg">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="<?php echo $baseURL; ?>/allUsersDashboard.php">
+    <meta property="og:title" content="Certified Photographers | PhotoBridge">
+    <meta property="og:description" content="Browse our directory of certified and professional photographers.">
+    <meta property="og:image" content="<?php echo $baseURL; ?>/public/images/c3.jpg">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="landingpage.css">
     <link rel="stylesheet" href="dashboard.css">
-     <link rel="icon" type="image/svg" href="public/images/svg.svg">
     <style>
            body{
             background-color: white;

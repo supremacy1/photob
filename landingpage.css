@@ -45,7 +45,7 @@ body {
 }
 
 .navLinks a, .navLinks li {
-    color: #1F3C58;
+    color: #f8fafc;
     text-decoration: none;
     cursor: pointer;
 }
@@ -182,6 +182,7 @@ body {
 @media (max-width: 768px) {
     .menuButton {
         display: block;
+        color: #721c24;
     }
 
     .navLinks {
@@ -190,7 +191,7 @@ body {
         position: absolute;
         top: 70px;
         right: 0;
-        background-color: #eceaea;
+        background-color:#1F3C58;
         width: 100%;
         text-align: center;
         padding: 1rem 0;

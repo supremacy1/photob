@@ -66,12 +66,20 @@ $baseURL = "http://" . $_SERVER['HTTP_HOST'] . "/photobridge";
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PhotoBridge Digital Place</title>
-    <meta name="description" content="Your go-to platform for finding photographers." />
+    <title>PhotoBridge - Find & Book Professional Photographers</title>
+    <meta name="description" content="The premier digital marketplace to discover, book, and connect with talented photographers for weddings, events, and photoshoots." />
+    <link rel="icon" type="image/svg" href="public/images/svg.svg">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="<?php echo $baseURL; ?>/index.php">
+    <meta property="og:title" content="PhotoBridge - Find & Book Professional Photographers">
+    <meta property="og:description" content="The premier digital marketplace to discover, book, and connect with talented photographers.">
+    <meta property="og:image" content="<?php echo $baseURL; ?>/public/images/p2.jpg">
+
     <!-- Font Awesome for social media icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="landingpage.css">
-    <link rel="icon" type="image/svg" href="public/images/svg.svg">
 
 </head>
 <style>
