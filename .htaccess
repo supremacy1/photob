@@ -1,0 +1,10 @@
+ 
+RewriteEngine On
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
+RewriteRule ^([^\.]+)$ $1.html [NC,L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+    
+RewriteCond %{HTTP_HOST} delightskcompanyltd\.com [NC]
+RewriteCond %{SERVER_PORT} 80
+RewriteRule ^(.*)$ https://www.delightskcompanyltd.com/$1 [R,L]
